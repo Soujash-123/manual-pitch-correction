@@ -79,3 +79,4 @@ npm run dev
 8. Finally, press play `▶` to listen to your correctly re-pitched audio!
 # manual-pitch-correction
 # manual-pitch-correction
+# manual-pitch-correction
